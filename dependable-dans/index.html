@@ -3,9 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dependable Dan&#39;s Handyman Service | Handyman in Milwaukee</title>
-<meta name="description" content="Dependable Dan&#39;s Handyman Service in Milwaukee: plumbing fixes, electrical, carpentry and painting for homes on the south side. Call (414) 204-3949.">
+<title>Handyman in Milwaukee, WI | Dependable Dan&#39;s Handyman Service</title>
+<meta name="description" content="Milwaukee handyman for plumbing fixes, electrical, carpentry and painting. Dan serves Bay View, Cudahy, St. Francis and the south side, Mon–Sat 7–6. Call (414) 204-3949.">
 <meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#4A3527">
+<!-- link preview card (texts, email, Facebook). When the site goes live, replace the preview address with the real domain. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dependable Dan&#39;s Handyman Service">
+<meta property="og:title" content="Dependable Dan&#39;s Handyman Service, Milwaukee">
+<meta property="og:description" content="Plumbing, electrical, carpentry and painting. One handyman for all of it. Call or text Dan at (414) 204-3949.">
+<meta property="og:url" content="https://your-job.github.io/preview/dependable-dans/">
+<meta property="og:image" content="https://your-job.github.io/preview/dependable-dans/img/dan-truck.jpg">
+<meta property="og:image:width" content="690">
+<meta property="og:image:height" content="838">
+<meta property="og:image:alt" content="Dan in his black pickup with the Dependable Dan&#39;s Handyman Service sign on the door">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%234A3527'/%3E%3Cg fill='none' stroke='%23F7F2EC' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M5.2 18.8 13.4 10.6'/%3E%3Crect x='10' y='7' width='10' height='4.2' rx='1' transform='rotate(45 15 9.1)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" as="image" href="img/dan-truck.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&amp;family=Source+Sans+3:wght@400;600&display=swap">
@@ -119,6 +132,9 @@ ul{margin:0;padding:0;list-style:none}
 .nav-d__phone .ico{width:1.1rem;height:1.1rem}
 .nav-d__cta{padding:.6rem 1.1rem;font-size:.95rem}
 @media (max-width:640px){.nav-d__phone{display:none}.brand{font-size:1.1rem}.nav-d__cta{padding:.55rem .85rem;font-size:.88rem}}
+.nav-d__cta{white-space:nowrap;flex:none}
+.nav-d .brand{min-width:0}
+@media (max-width:420px){.nav-d .brand{font-size:.98rem}.nav-d__in{gap:.8rem}}
 
 .hero-a{padding:clamp(2.5rem,7vw,5.5rem) 0}
 .hero-a__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
@@ -180,9 +196,79 @@ ul{margin:0;padding:0;list-style:none}
 .foot-b a{color:var(--text);font-weight:600;text-decoration:none}
 .foot-b .demo-note{margin-top:1rem}
 
+
+/* ---- added: nav links, open-now badge, about card, FAQ, contact form, footer, split call bar ---- */
+.nav-d__links{display:flex;gap:1.3rem;font-weight:600;font-size:.95rem}
+.nav-d__links a{text-decoration:none;opacity:.85}
+.nav-d__links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:1000px){.nav-d__links{display:none}}
+.open-now{display:inline-flex;align-items:center;gap:.4rem;margin-left:.75rem;padding:.15rem .6rem;border-radius:999px;font-size:.85rem;font-weight:600;background:color-mix(in srgb,currentColor 10%,transparent)}
+.open-now::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:#9A8F86}
+.open-now.is-open::before{background:#2E9E5B;box-shadow:0 0 0 3px rgba(46,158,91,.2)}
+.contact-b__meta .open-now{margin:.5rem 0 0}
+.hero-a__hours{flex-wrap:wrap}
+.about-b__box{background:var(--surface)}
+.about-b__box .checks{margin-bottom:1.5rem}
+.about-b__cta{width:100%}
+.faq__grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:start}
+.faq__list{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:1.15rem 0;font-family:var(--font-head);font-weight:var(--head-weight);letter-spacing:var(--head-tracking);font-size:1.12rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:1.5rem;line-height:1;color:var(--primary)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{color:var(--muted);margin:0 0 1.2rem}
+@media (max-width:860px){.faq__grid{grid-template-columns:1fr;gap:1.2rem}}
+.contact-b__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
+.contact-b__grid > *{min-width:0}
+.contact-b__form{padding:1.8rem;color:var(--text);background:var(--surface);border-color:transparent}
+.contact-b__form h3{margin:0}
+.contact-b__form .btn{width:100%}
+.contact-b .btn-ghost{color:var(--band-ink)}
+@media (max-width:860px){.contact-b__grid{grid-template-columns:1fr;gap:2rem}}
+.foot-b{padding:3rem 0 1.5rem}
+.foot-b__grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem}
+.foot-b__grid > *{min-width:0}
+.foot-b__grid p{margin:0 0 .4rem;overflow-wrap:anywhere}
+.foot-b__name,.foot-b__h{font-family:var(--font-head);font-weight:var(--head-weight);color:var(--text);margin-bottom:.6rem!important}
+.foot-b__copy{margin:2rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.85rem}
+@media (max-width:760px){.foot-b__grid{grid-template-columns:1fr;gap:1.4rem}}
+@media (max-width:760px){
+  .callbar{padding:0;overflow:hidden;gap:0}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1rem;color:inherit;text-decoration:none}
+  .callbar__call{flex:1}
+  .callbar__text{border-left:1px solid color-mix(in srgb,var(--primary-ink) 35%,transparent)}
+}
+.contact-b__grid .contact-b__phone{font-size:clamp(2.2rem,5.2vw,4.2rem);white-space:nowrap}
+.contact-b__meta .open-now{display:flex;width:max-content}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "address": {"@type": "PostalAddress", "addressCountry": "US", "addressLocality": "Milwaukee", "addressRegion": "WI", "postalCode": "53207", "streetAddress": ""}, "areaServed": ["Bay View", "St. Francis", "Cudahy", "South Milwaukee", "Walker\u0027s Point", "West Allis", "Oak Creek"], "name": "Dependable Dan\u0027s Handyman Service", "openingHours": "7 AM to 6 PM, closed Sundays", "telephone": "+14142043949"}
+{"@context": "https://schema.org", "@graph": [
+ {"@type": "HomeAndConstructionBusiness", "@id": "https://your-job.github.io/preview/dependable-dans/#business",
+  "name": "Dependable Dan's Handyman Service",
+  "description": "Handyman in Milwaukee, Wisconsin: plumbing fixes, electrical, carpentry and painting for homes on the south side.",
+  "url": "https://your-job.github.io/preview/dependable-dans/",
+  "image": "https://your-job.github.io/preview/dependable-dans/img/dan-truck.jpg",
+  "telephone": "+1-414-204-3949", "email": "dependabledanthehandyman@gmail.com",
+  "founder": {"@type": "Person", "name": "Dan"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Milwaukee", "addressRegion": "WI", "postalCode": "53207", "addressCountry": "US"},
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "07:00", "closes": "18:00"}],
+  "areaServed": [{"@type": "Place", "name": "Bay View, Milwaukee, WI"}, {"@type": "City", "name": "St. Francis, WI"}, {"@type": "City", "name": "Cudahy, WI"}, {"@type": "City", "name": "South Milwaukee, WI"}, {"@type": "Place", "name": "Walker's Point, Milwaukee, WI"}, {"@type": "City", "name": "West Allis, WI"}, {"@type": "City", "name": "Oak Creek, WI"}],
+  "knowsAbout": ["Handyman services", "Plumbing repair", "Electrical repair", "Carpentry", "Interior and exterior painting", "Flooring", "Kitchen backsplash"],
+  "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Handyman services", "itemListElement": [
+   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Plumbing fixes", "description": "Vanities, sinks, faucets and toilets replaced."}},
+   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Electrical", "description": "Light fixtures, switches and outlets replaced or added."}},
+   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Carpentry and trim", "description": "Interior doors hung and cased, baseboards fitted."}},
+   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Painting", "description": "Rooms, trim and exterior siding scraped and repainted."}},
+   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kitchens and floors", "description": "Tile backsplashes, countertop updates and plank flooring."}},
+   {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Exterior repairs", "description": "Downspouts reattached, storm door locks and handles replaced."}}]}},
+ {"@type": "FAQPage", "mainEntity": [
+  {"@type": "Question", "name": "Which neighborhoods does Dan work in?", "acceptedAnswer": {"@type": "Answer", "text": "Bay View, St. Francis, Cudahy, South Milwaukee, Walker's Point, West Allis and Oak Creek. If you live close by but don't see your area, call and ask."}},
+  {"@type": "Question", "name": "Is my job too small to call about?", "acceptedAnswer": {"@type": "Answer", "text": "Probably not. Dan takes on the jobs that are too small for a contractor, like one dead outlet, a sticking door or a downspout that came loose."}},
+  {"@type": "Question", "name": "When can I reach Dan?", "acceptedAnswer": {"@type": "Answer", "text": "Monday through Saturday, from 7 AM to 6 PM. He doesn't work on Sundays."}},
+  {"@type": "Question", "name": "How do I get a price for my repair?", "acceptedAnswer": {"@type": "Answer", "text": "Call or text (414) 204-3949 with a short description and your neighborhood. Photos of the problem help Dan give you a quicker answer on time and price."}},
+  {"@type": "Question", "name": "Does Dan work inside and outside the house?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Inside it's plumbing fixes, electrical, doors and trim, painting, backsplashes and floors. Outside it's siding paint, downspouts and storm door hardware."}}]}
+]}
 </script>
 </head>
 <body>
@@ -190,6 +276,7 @@ ul{margin:0;padding:0;list-style:none}
 <div class="preview-bar" role="note">Website draft prepared by 1 Page Only as a proposal for Dependable Dan&#39;s Handyman Service. This is not the business's official site yet.</div><header class="nav-d">
   <div class="wrap nav-d__in">
 <a class="brand" href="#top" aria-label="Dependable Dan&#39;s Handyman Service, back to top"><span class="brand__mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 19.8 13.4 10.6"/><rect x="10" y="7" width="10" height="4.2" rx="1" transform="rotate(45 15 9.1)"/></svg></span><span class="brand__name">Dependable Dan&#39;s Handyman Service</span></a>    <div class="nav-d__right">
+      <nav class="nav-d__links" aria-label="Sections"><a href="#services">Services</a><a href="#work">Recent jobs</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
       <a class="nav-d__phone" href="tel:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 4.8 4.8L14 12l4.5 1.5V17A2.5 2.5 0 0 1 16 19.5 13.5 13.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg>(414) 204-3949</a>
       <a class="btn btn-primary nav-d__cta" href="#contact">Get a quote</a>
     </div>
@@ -202,11 +289,11 @@ ul{margin:0;padding:0;list-style:none}
       <p class="lead">Dependable Dan&#39;s Handyman Service takes on the repairs that pile up around a Milwaukee house, from a rotted bathroom vanity to peeling garage siding. Call Dan directly any day but Sunday, from 7 in the morning until 6 at night.</p>
       <div class="btns">
         <a class="btn btn-primary" href="tel:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 4.8 4.8L14 12l4.5 1.5V17A2.5 2.5 0 0 1 16 19.5 13.5 13.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg>Call Dan</a>
-        <a class="btn btn-ghost" href="#contact">Ask for a quote</a>
+        <a class="btn btn-ghost" href="sms:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-5 4z"/></svg>Text a photo</a>
       </div>
-      <p class="hero-a__hours muted"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>7 AM to 6 PM, closed Sundays</p>
+      <p class="hero-a__hours muted"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Mon–Sat, 7 AM to 6 PM<span class="open-now" data-open-now hidden></span></p>
     </div>
-<div class="illus hero-a__media"><a class="zoom-fill" href="img/dan-truck.jpg" data-zoom aria-label="Open photo full size"><img src="img/dan-truck.jpg" alt="Plumbing, electrical, carpentry and painting. One handyman for all of it." loading="lazy"></a></div>  </div>
+<div class="illus hero-a__media"><a class="zoom-fill" href="img/dan-truck.jpg" data-zoom aria-label="Open photo full size"><img src="img/dan-truck.jpg" alt="Dan waving from his black pickup, with the Dependable Dan's Handyman Service sign on the door" width="690" height="838" fetchpriority="high"></a></div>  </div>
 </section><section class="sec svc-e" id="services">
   <div class="wrap">
     <div class="svc-e__head">
@@ -228,42 +315,42 @@ ul{margin:0;padding:0;list-style:none}
 <p class="intro">A few projects from around Milwaukee, several with the before photo next to the finished result.</p>    <div class="gallery-a__grid">
       <figure class="gallery-a__item">
         <a class="gallery-a__link" href="img/vanity-before-after.jpg" data-zoom aria-label="Open photo full size: Rotted bathroom vanity next to the new vanity and sink that replaced it">
-          <img src="img/vanity-before-after.jpg" alt="Rotted bathroom vanity next to the new vanity and sink that replaced it" loading="lazy">
+          <img src="img/vanity-before-after.jpg" width="619" height="398" alt="Rotted bathroom vanity next to the new vanity and sink that replaced it" loading="lazy">
           <span class="gallery-a__zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg></span>
         </a>
         <figcaption><span class="gallery-a__tag">Before / after</span>Water-damaged bathroom vanity torn out and replaced with a new cabinet, top and faucet.</figcaption>
       </figure>
       <figure class="gallery-a__item">
         <a class="gallery-a__link" href="img/kitchen-backsplash.jpg" data-zoom aria-label="Open photo full size: Kitchen counters with a black stone-look finish and white subway tile backsplash">
-          <img src="img/kitchen-backsplash.jpg" alt="Kitchen counters with a black stone-look finish and white subway tile backsplash" loading="lazy">
+          <img src="img/kitchen-backsplash.jpg" width="617" height="361" alt="Kitchen counters with a black stone-look finish and white subway tile backsplash" loading="lazy">
           <span class="gallery-a__zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg></span>
         </a>
         <figcaption>Kitchen refresh: stone-look countertops and a white subway-tile backsplash.</figcaption>
       </figure>
       <figure class="gallery-a__item">
         <a class="gallery-a__link" href="img/floor-before-after.jpg" data-zoom aria-label="Open photo full size: Stained red carpet replaced by dark wood-look plank flooring">
-          <img src="img/floor-before-after.jpg" alt="Stained red carpet replaced by dark wood-look plank flooring" loading="lazy">
+          <img src="img/floor-before-after.jpg" width="935" height="890" alt="Stained red carpet replaced by dark wood-look plank flooring" loading="lazy">
           <span class="gallery-a__zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg></span>
         </a>
         <figcaption><span class="gallery-a__tag">Before / after</span>Worn carpet pulled up and replaced with wood-look plank flooring.</figcaption>
       </figure>
       <figure class="gallery-a__item">
         <a class="gallery-a__link" href="img/door-trim.jpg" data-zoom aria-label="Open photo full size: New white five-panel interior door with fresh casing">
-          <img src="img/door-trim.jpg" alt="New white five-panel interior door with fresh casing" loading="lazy">
+          <img src="img/door-trim.jpg" width="306" height="703" alt="New white five-panel interior door with fresh casing" loading="lazy">
           <span class="gallery-a__zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg></span>
         </a>
         <figcaption>New interior door hung and cased, with matching baseboard.</figcaption>
       </figure>
       <figure class="gallery-a__item">
         <a class="gallery-a__link" href="img/garage-before-after.jpg" data-zoom aria-label="Open photo full size: Peeling garage siding and the same garage repainted dark brown">
-          <img src="img/garage-before-after.jpg" alt="Peeling garage siding and the same garage repainted dark brown" loading="lazy">
+          <img src="img/garage-before-after.jpg" width="617" height="710" alt="Peeling garage siding and the same garage repainted dark brown" loading="lazy">
           <span class="gallery-a__zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg></span>
         </a>
         <figcaption><span class="gallery-a__tag">Before / after</span>Peeling garage siding scraped and repainted.</figcaption>
       </figure>
       <figure class="gallery-a__item">
         <a class="gallery-a__link" href="img/downspout-before-after.jpg" data-zoom aria-label="Open photo full size: Brick house corner with a missing downspout, then with the downspout reinstalled">
-          <img src="img/downspout-before-after.jpg" alt="Brick house corner with a missing downspout, then with the downspout reinstalled" loading="lazy">
+          <img src="img/downspout-before-after.jpg" width="619" height="710" alt="Brick house corner with a missing downspout, then with the downspout reinstalled" loading="lazy">
           <span class="gallery-a__zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg></span>
         </a>
         <figcaption><span class="gallery-a__tag">Before / after</span>Missing downspout put back so rain runs away from the foundation.</figcaption>
@@ -275,27 +362,78 @@ ul{margin:0;padding:0;list-style:none}
     <div>
       <h2>One handyman, four trades</h2>
 <p>Dependable Dan&#39;s Handyman Service is Dan and his black pickup, the one with the wood-grain sign on the door. He works on Milwaukee&#39;s south side and the neighborhoods around it, taking on the plumbing, electrical, carpentry and painting jobs that are too small for a contractor.</p><p>Call between 7 AM and 6 PM on any day but Sunday, or email a few photos of the problem to get the conversation started.</p><p class="owner"><strong>Dan</strong><span>Owner, Dependable Dan&#39;s Handyman Service</span></p>    </div>
+    <aside class="card about-b__box" aria-label="At a glance">
+      <h3>At a glance</h3>
+      <ul class="checks">
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 4.5 4.5L19.5 6.5"/></svg><span>Plumbing, electrical, carpentry and painting from one person</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 4.5 4.5L19.5 6.5"/></svg><span>Small jobs welcome, the ones a contractor won&#39;t take</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 4.5 4.5L19.5 6.5"/></svg><span>Monday to Saturday, 7 AM to 6 PM</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 4.5 4.5L19.5 6.5"/></svg><span>South side and nearby suburbs, from Walker&#39;s Point down to Oak Creek</span></li>
+      </ul>
+      <a class="btn btn-primary about-b__cta" href="sms:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-5 4z"/></svg>Text Dan a photo</a>
+    </aside>
+  </div>
+</section><section class="sec faq" id="faq">
+  <div class="wrap faq__grid">
+    <div>
+      <h2>Questions people ask Dan</h2>
+      <p class="intro">Short answers before you pick up the phone.</p>
+    </div>
+    <div class="faq__list">
+      <details><summary>Which neighborhoods does Dan work in?</summary><p>Bay View, St. Francis, Cudahy, South Milwaukee, Walker&#39;s Point, West Allis and Oak Creek. If you live close by but don&#39;t see your area, call and ask.</p></details>
+      <details><summary>Is my job too small to call about?</summary><p>Probably not. Dan takes on the jobs that are too small for a contractor, like one dead outlet, a sticking door or a downspout that came loose.</p></details>
+      <details><summary>When can I reach Dan?</summary><p>Monday through Saturday, from 7 AM to 6 PM. He doesn&#39;t work on Sundays.</p></details>
+      <details><summary>How do I get a price for my repair?</summary><p>Call or text (414) 204-3949 with a short description and your neighborhood. Photos of the problem help Dan give you a quicker answer on time and price.</p></details>
+      <details><summary>Does Dan work inside and outside the house?</summary><p>Yes. Inside it&#39;s plumbing fixes, electrical, doors and trim, painting, backsplashes and floors. Outside it&#39;s siding paint, downspouts and storm door hardware.</p></details>
+    </div>
   </div>
 </section><section class="sec contact-b" id="contact">
   <div class="wrap">
-    <h2>What needs fixing?</h2>
-    <a class="contact-b__phone" href="tel:+14142043949">(414) 204-3949</a>
-    <p class="contact-b__text">Call or text Dan with a short description and your neighborhood. Photos of the problem help him give you a quicker answer on time and price.</p>
-    <div class="btns">
-      <a class="btn contact-b__btn" href="tel:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 4.8 4.8L14 12l4.5 1.5V17A2.5 2.5 0 0 1 16 19.5 13.5 13.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg>Call Dan</a>
-<a class="btn btn-ghost" href="mailto:dependabledanthehandyman@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>dependabledanthehandyman@gmail.com</a>    </div>
+    <div class="contact-b__grid">
+      <div>
+        <h2>What needs fixing?</h2>
+        <a class="contact-b__phone" href="tel:+14142043949">(414) 204-3949</a>
+        <p class="contact-b__text">Call or text Dan with a short description and your neighborhood. Photos of the problem help him give you a quicker answer on time and price.</p>
+        <div class="btns">
+          <a class="btn contact-b__btn" href="tel:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 4.8 4.8L14 12l4.5 1.5V17A2.5 2.5 0 0 1 16 19.5 13.5 13.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg>Call Dan</a>
+          <a class="btn btn-ghost" href="sms:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-5 4z"/></svg>Text Dan</a>
+          <a class="btn btn-ghost" href="mailto:dependabledanthehandyman@gmail.com?subject=Repair%20request"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>Email photos</a>
+        </div>
+      </div>
+      <form class="form card contact-b__form" action="mailto:dependabledanthehandyman@gmail.com" method="post" enctype="text/plain">
+        <h3>Ask for a quote</h3>
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Neighborhood<select name="neighborhood"><option>Bay View</option><option>St. Francis</option><option>Cudahy</option><option>South Milwaukee</option><option>Walker&#39;s Point</option><option>West Allis</option><option>Oak Creek</option><option>Somewhere else nearby</option></select></label>
+        <label>What needs fixing?<textarea name="job" placeholder="For example: bathroom faucet drips, and the hallway light stopped working" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Send to Dan</button>
+        <p class="form-note">Prefer texting? Send a photo to (414) 204-3949.</p>
+      </form>
+    </div>
     <div class="contact-b__meta">
-      <p><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>7 AM to 6 PM, closed Sundays</p>
+      <p><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Mon–Sat, 7 AM to 6 PM<br>Closed Sundays<span class="open-now" data-open-now hidden></span></span></p>
       <div><h3 class="area-h">Neighborhoods</h3>
 <ul class="chips"><li>Bay View</li><li>St. Francis</li><li>Cudahy</li><li>South Milwaukee</li><li>Walker&#39;s Point</li><li>West Allis</li><li>Oak Creek</li></ul></div>
     </div>
   </div>
 </section></main><footer class="foot-b">
-  <div class="wrap foot-b__in">
-    <p><strong>Dependable Dan&#39;s Handyman Service</strong>, Milwaukee</p>
-    <p><a href="tel:+14142043949">(414) 204-3949</a></p>
-    <p>&copy; 2026</p>
+  <div class="wrap foot-b__grid">
+    <div>
+      <p class="foot-b__name">Dependable Dan&#39;s Handyman Service</p>
+      <p>Handyman in Milwaukee, Wisconsin: plumbing fixes, electrical, carpentry and painting.</p>
+    </div>
+    <div>
+      <p class="foot-b__h">Contact</p>
+      <p><a href="tel:+14142043949">(414) 204-3949</a></p>
+      <p><a href="mailto:dependabledanthehandyman@gmail.com">dependabledanthehandyman@gmail.com</a></p>
+      <p>Mon–Sat, 7 AM to 6 PM</p>
+    </div>
+    <div>
+      <p class="foot-b__h">On this page</p>
+      <p><a href="#services">Services</a> · <a href="#work">Recent jobs</a> · <a href="#about">About</a> · <a href="#faq">FAQ</a></p>
+    </div>
   </div>
+  <div class="wrap"><p class="foot-b__copy">&copy; 2026 Dependable Dan&#39;s Handyman Service, Milwaukee, WI 53207</p></div>
 </footer><dialog class="lightbox" aria-label="Photo viewer">
   <button class="lightbox__btn lightbox__close" type="button" aria-label="Close">&times;</button>
   <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous photo">&#8249;</button>
@@ -337,7 +475,25 @@ ul{margin:0;padding:0;list-style:none}
   });
 })();
 </script>
-<a class="callbar" href="tel:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 4.8 4.8L14 12l4.5 1.5V17A2.5 2.5 0 0 1 16 19.5 13.5 13.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg><span>Call Dan</span></a>
+<div class="callbar"><a class="callbar__call" href="tel:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.5l1.5 4.5-2.2 1.4a11 11 0 0 0 4.8 4.8L14 12l4.5 1.5V17A2.5 2.5 0 0 1 16 19.5 13.5 13.5 0 0 1 2.5 6 2.5 2.5 0 0 1 5 3.5z"/></svg><span>Call Dan</span></a><a class="callbar__text" href="sms:+14142043949"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-5 4z"/></svg><span>Text</span></a></div>
+<script>
+/* "Open now" badge, computed in Milwaukee time (Mon-Sat 7-18) */
+(function () {
+  var els = document.querySelectorAll('[data-open-now]');
+  if (!els.length || !window.Intl) return;
+  try {
+    var parts = new Intl.DateTimeFormat('en-US', {timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', hourCycle: 'h23'}).formatToParts(new Date());
+    var day = '', hour = 0;
+    parts.forEach(function (p) { if (p.type === 'weekday') day = p.value; if (p.type === 'hour') hour = parseInt(p.value, 10); });
+    var open = day !== 'Sun' && hour >= 7 && hour < 18, text;
+    if (open) text = 'Open now, until 6 PM';
+    else if (day !== 'Sun' && hour < 7) text = 'Closed now, opens at 7 AM';
+    else if (day === 'Sat' || day === 'Sun') text = 'Closed now, opens Monday at 7 AM';
+    else text = 'Closed now, opens tomorrow at 7 AM';
+    els.forEach(function (el) { el.textContent = text; el.classList.toggle('is-open', open); el.hidden = false; });
+  } catch (e) {}
+})();
+</script>
 <script>
 document.querySelectorAll('form').forEach(function (f) {
   f.addEventListener('submit', function (e) {
